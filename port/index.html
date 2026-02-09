@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redjdal Abd ELhadi - Software Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">Redjdal</a>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="profile-container fade-in">
+                <div class="profile-glow"></div>
+                <img src="1.png" alt="Redjdal Abd ELhadi" class="profile-img">
+            </div>
+            
+            <div class="intro-text">
+                <h2 class="fade-in delay-1">Hi, I'm <span class="highlight">Abdou</span></h2>
+                <h3 class="tagline fade-in delay-2">I'm a <span class="highlight">Software Developer</span></h3>
+                <p class="description fade-in delay-3">
+                    Passionate developer specializing in creating exceptional digital experiences. 
+                    I transform complex problems into elegant, user-friendly solutions with a focus on performance and accessibility.
+                </p>
+                
+                <div class="social-links fade-in delay-4">
+                    <a href="https://www.linkedin.com/in/abdou-redgdal-0b7912394/">LinkedIn</a><br>
+                    <a href="https://github.com/5ozama-abdou">GitHub</a><br>
+                    <a href="https://discord.com/users/625730740004323328">Discord</a><br>
+                    <a href="https://www.instagram.com/glaacer/">Instagram</a><br>
+                </div>
+                
+                <a href="#contact" class="cta-button">Hire Me</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="copyright">
+                &copy; 2026 Redjdal Abd ELhadi. All rights reserved. Crafted with precision and passion.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
